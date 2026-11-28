@@ -1,0 +1,10 @@
+{
+  "name": "zotero-position-links",
+  "version": "0.1.1",
+  "description": "Zotero 10.0.8 PDF 双向位置关联插件（支持多目标选择列表与会话返回/前进）",
+  "private": true,
+  "license": "AGPL-3.0-or-later",
+  "scripts": {
+    "build": "python scripts/build.py"
+  }
+}

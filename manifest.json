@@ -1,0 +1,15 @@
+{
+  "manifest_version": 2,
+  "name": "Zotero 双向位置关联 (Position Links)",
+  "version": "0.1.1",
+  "description": "在 Zotero 10.0.8 内置 PDF 阅读器中建立跨文献批注／页面双向位置关联，支持多目标选择列表与本次会话返回／前进。",
+  "author": "Zotero Position Links Contributors",
+  "applications": {
+    "zotero": {
+      "id": "position-links@local.zotero",
+      "update_url": "https://zotero-position-links.invalid/updates.json",
+      "strict_min_version": "10.0.0",
+      "strict_max_version": "10.*"
+    }
+  }
+}
